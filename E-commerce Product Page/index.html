@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern Product Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrapper">
+  <div class="product-card">
+
+    <!-- LEFT SIDE -->
+    <div class="left">
+      <img id="mainImage" src="https://picsum.photos/500?1" class="main-img">
+
+      <div class="thumbnails">
+        <img src="https://picsum.photos/500?1" onclick="changeImage(this)">
+        <img src="https://picsum.photos/500?2" onclick="changeImage(this)">
+        <img src="https://picsum.photos/500?3" onclick="changeImage(this)">
+        <img src="https://picsum.photos/500?4" onclick="changeImage(this)">
+      </div>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="right">
+      <h2>Premium Sneakers</h2>
+      <p class="rating">⭐ 4.5</p>
+      <p class="price">₹2,499</p>
+
+      <p class="description">
+        Lightweight premium sneakers built for comfort and everyday style.
+        Breathable material with durable sole for long-lasting performance.
+      </p>
+
+      <!-- SIZE -->
+      <div class="sizes">
+        <p>Size:</p>
+        <button class="size-btn">6</button>
+        <button class="size-btn">7</button>
+        <button class="size-btn">8</button>
+        <button class="size-btn">9</button>
+      </div>
+
+      <!-- QUANTITY -->
+      <div class="quantity">
+        <button onclick="decreaseQty()">−</button>
+        <input type="number" id="qty" value="1" min="1">
+        <button onclick="increaseQty()">+</button>
+      </div>
+
+      <!-- BUTTONS -->
+      <div class="actions">
+        <button class="primary" onclick="addToCart()">Add to Cart</button>
+        <button class="secondary" onclick="addToWishlist()">Wishlist</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- CART PANEL -->
+<div class="side-panel" id="cartPanel">
+  <div class="panel-header">
+    <h3>Cart</h3>
+    <button onclick="closeCart()">✕</button>
+  </div>
+  <div id="cartItems"></div>
+</div>
+
+<!-- WISHLIST PANEL -->
+<div class="side-panel" id="wishlistPanel">
+  <div class="panel-header">
+    <h3>Wishlist</h3>
+    <button onclick="closeWishlist()">✕</button>
+  </div>
+  <div id="wishlistItems"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Invoice Generator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Invoice Generator</h2>
+
+  <!-- CLIENT DETAILS -->
+  <div class="client-details">
+    <input type="text" id="clientName" placeholder="Client Name">
+    <input type="text" id="clientAddress" placeholder="Client Address">
+    <input type="date" id="invoiceDate">
+  </div>
+
+  <!-- ADD ITEM -->
+  <div class="add-item">
+    <input type="text" id="itemName" placeholder="Item Name">
+    <input type="number" id="itemQty" placeholder="Qty">
+    <input type="number" id="itemPrice" placeholder="Price">
+    <button onclick="addItem()">Add Item</button>
+  </div>
+
+  <!-- TABLE -->
+  <table>
+    <thead>
+      <tr>
+        <th>Item</th>
+        <th>Qty</th>
+        <th>Price</th>
+        <th>Total</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody id="invoiceItems"></tbody>
+  </table>
+
+  <div class="total-section">
+    <h3>Grand Total: ₹ <span id="grandTotal">0</span></h3>
+  </div>
+
+  <button class="print-btn" onclick="printInvoice()">Print Invoice</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

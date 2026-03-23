@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Time Zone Converter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Time Zone Converter</h2>
+
+<input type="time" id="timeInput">
+
+<select id="fromZone">
+<option value="UTC">UTC</option>
+<option value="Asia/Kolkata">India (IST)</option>
+<option value="America/New_York">New York</option>
+<option value="Europe/London">London</option>
+<option value="Asia/Tokyo">Tokyo</option>
+</select>
+
+<select id="toZone">
+<option value="Asia/Kolkata">India (IST)</option>
+<option value="UTC">UTC</option>
+<option value="America/New_York">New York</option>
+<option value="Europe/London">London</option>
+<option value="Asia/Tokyo">Tokyo</option>
+</select>
+
+<button onclick="convertTime()">Convert</button>
+
+<h3 id="result"></h3>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

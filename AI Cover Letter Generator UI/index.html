@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>AI Cover Letter Generator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>AI Cover Letter Generator</h1>
+
+<input id="name" placeholder="Your Name">
+<input id="role" placeholder="Job Role">
+<input id="company" placeholder="Company Name">
+<input id="skills" placeholder="Skills (comma separated)">
+
+<textarea id="experience" placeholder="Brief Experience"></textarea>
+
+<button onclick="generateLetter()">Generate Cover Letter</button>
+
+<h2>Generated Cover Letter</h2>
+
+<textarea id="output" placeholder="Your cover letter will appear here..."></textarea>
+
+<button onclick="copyLetter()">Copy Letter</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

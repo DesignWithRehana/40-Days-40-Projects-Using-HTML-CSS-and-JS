@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Survey / Poll App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="poll-container">
+    <h2>What's Your Favorite Frontend Framework?</h2>
+
+    <form id="pollForm">
+      <label>
+        <input type="radio" name="option" value="React">
+        React
+      </label>
+
+      <label>
+        <input type="radio" name="option" value="Vue">
+        Vue
+      </label>
+
+      <label>
+        <input type="radio" name="option" value="Angular">
+        Angular
+      </label>
+
+      <label>
+        <input type="radio" name="option" value="Svelte">
+        Svelte
+      </label>
+
+      <button type="submit">Vote</button>
+    </form>
+
+    <div id="results" class="results"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Live Markdown Editor</title>
+<link rel="stylesheet" href="style.css">
+
+<!-- Markdown Parser Library -->
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Live Markdown Editor</h1>
+
+<div class="editor">
+
+<textarea id="markdownInput" placeholder="Type Markdown here...">
+# Welcome
+
+## Live Markdown Editor
+
+**Bold Text**
+
+*Italic Text*
+
+- List Item 1
+- List Item 2
+
+[Visit Website](https://example.com)
+</textarea>
+
+<div id="preview"></div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

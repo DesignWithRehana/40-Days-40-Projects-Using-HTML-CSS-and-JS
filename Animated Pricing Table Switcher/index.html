@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Animated Pricing Table Switcher</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Pricing Plans</h1>
+
+<div class="switcher">
+
+<span>Monthly</span>
+
+<label class="toggle">
+<input type="checkbox" id="priceToggle">
+<span class="slider"></span>
+</label>
+
+<span>Yearly</span>
+
+</div>
+
+<div class="pricing">
+
+<div class="card">
+<h2>Basic</h2>
+<p class="price" data-month="9" data-year="90">₹9</p>
+
+<ul>
+<li>5 Projects</li>
+<li>10GB Storage</li>
+<li>Email Support</li>
+</ul>
+
+<button>Select Plan</button>
+
+</div>
+
+
+<div class="card popular">
+
+<h2>Pro</h2>
+<p class="price" data-month="19" data-year="190">₹19</p>
+
+<ul>
+<li>20 Projects</li>
+<li>50GB Storage</li>
+<li>Priority Support</li>
+</ul>
+
+<button>Select Plan</button>
+
+</div>
+
+
+<div class="card">
+
+<h2>Enterprise</h2>
+<p class="price" data-month="39" data-year="390">₹39</p>
+
+<ul>
+<li>Unlimited Projects</li>
+<li>200GB Storage</li>
+<li>24/7 Support</li>
+</ul>
+
+<button>Select Plan</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

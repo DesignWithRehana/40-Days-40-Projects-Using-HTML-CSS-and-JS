@@ -1,0 +1,145 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',Arial;
+}
+
+body{
+display:flex;
+gap:30px;
+padding:30px;
+background:#042354;
+justify-content:center;
+}
+
+/* Form */
+
+.container{
+width:35%;
+background:white;
+padding:25px;
+border-radius:16px;
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+height:95vh;
+overflow:auto;
+}
+
+input, textarea, select{
+width:100%;
+padding:10px;
+margin-bottom:12px;
+border:1px solid #e5e7eb;
+border-radius:8px;
+font-size:14px;
+}
+
+textarea{
+resize:none;
+height:80px;
+}
+
+button{
+width:100%;
+padding:10px;
+border:none;
+background:#2563eb;
+color:white;
+border-radius:8px;
+cursor:pointer;
+font-weight:600;
+margin-bottom:10px;
+}
+
+button:hover{
+background:#1d4ed8;
+}
+
+/* Resume */
+
+.preview{
+width:794px;
+min-height:1123px;
+background:white;
+border-radius:10px;
+overflow:hidden;
+display:flex;
+}
+
+.sidebar{
+width:30%;
+background:#1e293b;
+color:white;
+padding:30px 20px;
+}
+
+.sidebar h1{
+font-size:22px;
+margin-bottom:5px;
+}
+
+.sidebar h3{
+font-size:14px;
+margin-bottom:15px;
+color:#cbd5e1;
+}
+
+.sidebar p{
+font-size:13px;
+margin-bottom:6px;
+}
+
+.sidebar h2{
+margin-top:20px;
+margin-bottom:10px;
+font-size:14px;
+text-transform:uppercase;
+border-bottom:1px solid rgba(255,255,255,0.2);
+padding-bottom:5px;
+}
+
+.main{
+width:70%;
+padding:40px;
+}
+
+.section{
+margin-bottom:25px;
+cursor:move;
+}
+
+.section h2{
+font-size:16px;
+margin-bottom:10px;
+border-bottom:2px solid #2563eb;
+padding-bottom:5px;
+}
+
+.section p{
+font-size:14px;
+margin-bottom:8px;
+line-height:1.5;
+}
+
+ul{
+margin-left:18px;
+}
+
+ul li{
+font-size:14px;
+margin-bottom:6px;
+}
+
+/* Templates */
+
+.template-corporate .sidebar{
+background:#0f172a;
+}
+
+.template-modern .sidebar{
+background:#111827;
+}
+
+.template-modern .section h2{
+border-bottom:2px solid #38bdf8;
+}

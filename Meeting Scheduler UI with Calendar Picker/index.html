@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meeting Scheduler</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Flatpickr (Calendar Picker) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+<script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Meeting Scheduler</h2>
+
+    <!-- Name -->
+    <input type="text" id="name" placeholder="Enter your name">
+
+    <!-- Date Picker -->
+    <input type="text" id="datePicker" placeholder="Select Date">
+
+    <!-- Time Slots -->
+    <div class="time-slots">
+        <button class="slot">10:00 AM</button>
+        <button class="slot">11:00 AM</button>
+        <button class="slot">12:00 PM</button>
+        <button class="slot">02:00 PM</button>
+        <button class="slot">04:00 PM</button>
+    </div>
+
+    <!-- Submit -->
+    <button id="scheduleBtn">Schedule Meeting</button>
+
+    <!-- Result -->
+    <p id="result"></p>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

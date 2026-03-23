@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PDF Merger</title>
+<link rel="stylesheet" href="style.css">
+
+<!-- PDF-LIB CDN -->
+<script src="https://unpkg.com/pdf-lib/dist/pdf-lib.min.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>PDF Merger</h2>
+
+    <input type="file" id="fileInput" multiple accept="application/pdf">
+
+    <ul id="fileList"></ul>
+
+    <button id="mergeBtn">Merge & Download</button>
+
+    <p id="status"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

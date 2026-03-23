@@ -1,0 +1,128 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Segoe UI',sans-serif;
+background:#0f172a;
+color:white;
+}
+
+/* FORM UI */
+
+.center{
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.form-box{
+background:#1e293b;
+padding:30px;
+border-radius:12px;
+width:380px;
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+input,textarea{
+padding:10px;
+border:none;
+border-radius:6px;
+}
+
+textarea{
+height:70px;
+resize:none;
+}
+
+button{
+padding:10px;
+border:none;
+border-radius:6px;
+background:#3b82f6;
+color:white;
+font-weight:bold;
+cursor:pointer;
+}
+
+button:hover{
+background:#2563eb;
+}
+
+/* GENERATED WEBSITE */
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:rgba(15,23,42,0.9);
+padding:15px 40px;
+display:flex;
+justify-content:space-between;
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+}
+
+.hero{
+height:800px;
+background:linear-gradient(135deg,#3b82f6,#9333ea);
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+font-size: 40px;
+}
+
+section{
+padding:100px 40px;
+max-width:1000px;
+margin:auto;
+}
+
+section#skills, section#projects, section#contact {
+    padding-top: 0px;
+}
+
+
+.skills span{
+display:inline-block;
+background:#3b82f6;
+padding:8px 15px;
+margin:8px;
+border-radius:30px;
+transition:0.3s;
+}
+
+.skills span:hover{
+background:#2563eb;
+transform:scale(1.1);
+}
+
+.project{
+background:#1e293b;
+padding:20px;
+margin-top:20px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.project:hover{
+transform:translateY(-5px);
+background:#334155;
+}
+
+.contact{
+text-align:center;
+}

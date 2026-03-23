@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Premium Resume Builder</title>
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Resume Builder</h2>
+
+<label>Template</label>
+<select id="templateSelect">
+<option value="harvard">Harvard</option>
+<option value="corporate">Corporate</option>
+<option value="modern">Modern</option>
+</select>
+
+<input id="name" placeholder="Full Name">
+<input id="title" placeholder="Professional Title">
+<input id="email" placeholder="Email">
+<input id="phone" placeholder="Phone">
+
+<textarea id="summary" placeholder="Professional Summary"></textarea>
+
+<h3>Education</h3>
+<div id="educationList"></div>
+<button id="addEducation">Add Education</button>
+
+<h3>Experience</h3>
+<div id="experienceList"></div>
+<button id="addExperience">Add Experience</button>
+
+<input id="skills" placeholder="Skills (comma separated)">
+
+<button id="generateBtn">Generate Resume</button>
+<button id="downloadBtn">Download PDF</button>
+
+</div>
+
+
+<!-- Resume Preview -->
+
+<div class="preview template-harvard" id="resumePreview">
+
+<div class="sidebar">
+
+<h1 id="pName">Your Name</h1>
+<h3 id="pTitle"></h3>
+<p id="pContact"></p>
+
+<h2>Skills</h2>
+<ul id="pSkills"></ul>
+
+</div>
+
+
+<div class="main" id="dragArea">
+
+<div class="section" draggable="true">
+<h2>Professional Summary</h2>
+<p id="pSummary"></p>
+</div>
+
+<div class="section" draggable="true">
+<h2>Experience</h2>
+<div id="pExperience"></div>
+</div>
+
+<div class="section" draggable="true">
+<h2>Education</h2>
+<div id="pEducation"></div>
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
